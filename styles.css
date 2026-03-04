@@ -1,0 +1,38 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(122, 235, 235);
+}
+header{
+    text-align: center;
+    background: tomato;
+    color:rgb(122, 235, 235);
+    padding: 15PX;
+}
+nav ul{
+    list-style-type: square;
+    margin: 0;
+    padding: 20px;
+    background-color: #08b179;
+}
+nav ul li{
+    text-decoration: double;
+    color: #333;
+    font-weight: bold;
+}
+section{
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,1);
+}
+footer{
+    background: #333;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}

@@ -1,0 +1,28 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0px;
+    background: grey;
+}
+section{
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,1);
+}
+h3{
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    background: rgb(228, 183, 219);
+}
+footer{
+    margin: 1px;
+    padding: 15px;
+    background: #13c6ea;
+    color: rgb(14, 12, 12);
+    list-style-type: square;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
